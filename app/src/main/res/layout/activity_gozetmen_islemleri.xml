@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://tools.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_charcoal"
+    android:padding="24dp"
+    tools:context=".GozetmenIslemleriActivity">
+
+    <LinearLayout
+        android:id="@+id/gozetmenHeader"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginTop="12dp"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageButton
+            android:id="@+id/btnBackGozetmen"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="?android:attr/selectableItemBackgroundBorderless"
+            android:src="@android:drawable/ic_menu_revert"
+            app:tint="@color/electric_amber" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="GÖZETMEN TANIMLAMA"
+            android:textColor="@color/pure_white"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginStart="16dp"
+            android:letterSpacing="0.05" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="24dp"
+        android:scrollbars="none"
+        app:layout_constraintTop_toBottomOf="@id/gozetmenHeader"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="20dp"
+                app:cardElevation="0dp"
+                app:cardBackgroundColor="@color/surface_charcoal">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="26dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Gözetmen Unvan, Ad ve Soyad"
+                        android:textColor="@color/text_silver_muted"
+                        android:textSize="13sp"
+                        android:textStyle="bold"
+                        android:layout_marginBottom="8dp"/>
+
+                    <EditText
+                        android:id="@+id/etGozetmenAd"
+                        android:layout_width="match_parent"
+                        android:layout_height="52dp"
+                        android:background="@android:drawable/editbox_background_normal"
+                        android:backgroundTint="@color/input_charcoal_bg"
+                        android:hint="Örn: Prof. Dr. Ahmet Yılmaz"
+                        android:textColorHint="@color/text_silver_muted"
+                        android:textColor="@color/pure_white"
+                        android:inputType="textPersonName"
+                        android:paddingHorizontal="16dp"
+                        android:textSize="15sp"
+                        android:layout_marginBottom="20dp" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Sisteme Giriş E-postası"
+                        android:textColor="@color/text_silver_muted"
+                        android:textSize="13sp"
+                        android:textStyle="bold"
+                        android:layout_marginBottom="8dp"/>
+
+                    <EditText
+                        android:id="@+id/etGozetmenEmail"
+                        android:layout_width="match_parent"
+                        android:layout_height="52dp"
+                        android:background="@android:drawable/editbox_background_normal"
+                        android:backgroundTint="@color/input_charcoal_bg"
+                        android:hint="Örn: ahmet@uni.edu.tr"
+                        android:textColorHint="@color/text_silver_muted"
+                        android:textColor="@color/pure_white"
+                        android:inputType="textEmailAddress"
+                        android:paddingHorizontal="16dp"
+                        android:textSize="15sp"
+                        android:layout_marginBottom="20dp" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Sisteme Giriş Şifresi"
+                        android:textColor="@color/text_silver_muted"
+                        android:textSize="13sp"
+                        android:textStyle="bold"
+                        android:layout_marginBottom="8dp"/>
+
+                    <EditText
+                        android:id="@+id/etGozetmenSifre"
+                        android:layout_width="match_parent"
+                        android:layout_height="52dp"
+                        android:background="@android:drawable/editbox_background_normal"
+                        android:backgroundTint="@color/input_charcoal_bg"
+                        android:hint="En az 6 karakter"
+                        android:textColorHint="@color/text_silver_muted"
+                        android:textColor="@color/pure_white"
+                        android:inputType="textPassword"
+                        android:paddingHorizontal="16dp"
+                        android:textSize="15sp"
+                        android:layout_marginBottom="20dp" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Bağlı Olduğu Bölüm (Kadro)"
+                        android:textColor="@color/text_silver_muted"
+                        android:textSize="13sp"
+                        android:textStyle="bold"
+                        android:layout_marginBottom="8dp"/>
+
+                    <Spinner
+                        android:id="@+id/spGozetmenBolum"
+                        android:layout_width="match_parent"
+                        android:layout_height="52dp"
+                        android:backgroundTint="@color/electric_amber"
+                        android:spinnerMode="dropdown"
+                        android:layout_marginBottom="20dp"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="İzin Günü veya Mazeret Detayı"
+                        android:textColor="@color/text_silver_muted"
+                        android:textSize="13sp"
+                        android:textStyle="bold"
+                        android:layout_marginBottom="8dp"/>
+
+                    <EditText
+                        android:id="@+id/etGozetmenMazeret"
+                        android:layout_width="match_parent"
+                        android:layout_height="52dp"
+                        android:background="@android:drawable/editbox_background_normal"
+                        android:backgroundTint="@color/input_charcoal_bg"
+                        android:hint="Örn: Pazartesi 09:00 - Akademik İzinli"
+                        android:textColorHint="@color/text_silver_muted"
+                        android:textColor="@color/pure_white"
+                        android:inputType="text"
+                        android:paddingHorizontal="16dp"
+                        android:textSize="15sp"
+                        android:layout_marginBottom="32dp" />
+
+                    <Button
+                        android:id="@+id/btnGozetmenKaydet"
+                        android:layout_width="match_parent"
+                        android:layout_height="54dp"
+                        android:text="Gözetmeni Havuza Ekle"
+                        android:textColor="@color/bg_charcoal"
+                        android:textStyle="bold"
+                        android:backgroundTint="@color/electric_amber"
+                        android:letterSpacing="0.02"
+                        app:cornerRadius="12dp" />
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <Button
+                android:id="@+id/btnMazeretYonetimi"
+                android:layout_width="match_parent"
+                android:layout_height="54dp"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="30dp"
+                android:text="Bekleyen Mazeretleri Yönet"
+                android:textColor="@color/bg_charcoal"
+                android:textStyle="bold"
+                android:backgroundTint="#EFA332"
+                android:letterSpacing="0.02"
+                app:cornerRadius="12dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Kayıtlı Gözetmenler"
+                android:textColor="@color/electric_amber"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="16dp"/>
+
+            <LinearLayout
+                android:id="@+id/dynamicGozetmenListContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginBottom="40dp"/>
+
+        </LinearLayout>
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>
